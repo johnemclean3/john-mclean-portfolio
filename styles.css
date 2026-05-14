@@ -145,6 +145,7 @@ nav .right a:hover{
 
 .skills-section .cells{
     display: flex;
+    margin-top: 25px;
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
